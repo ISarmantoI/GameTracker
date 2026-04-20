@@ -36,7 +36,6 @@
 1. Клонируй репозиторий:
 ```bash
 git clone <repo-url>
-cd gametracker
 ```
 
 2. Создай `.env` файл и заполни переменные:
